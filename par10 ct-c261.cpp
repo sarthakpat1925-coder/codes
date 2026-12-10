@@ -7,7 +7,7 @@ int main ()
 	scanf("%s",&name);
 	printf("/nEnter the Roll no :");
 	scanf("%d",&roll_no);
-	for(i=0;i<10;i++)
+	for(i=0;i<8;i++)
 	{
 		printf("Enter your id :");
 		scanf("%d",&id);
